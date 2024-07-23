@@ -96,7 +96,7 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 
 ![image](https://github.com/user-attachments/assets/dceaf018-41f4-4649-b2d9-f89d64f51eae)
 
-3. Now we need to open the settings menu and setup Gradle and Java. The settings menu can be reached via **File > Settings…** or by pressing **Ctrl+Alt+S**:
+3. Now we need to open the settings menu and setup Gradle and Java. The settings menu can be reached via **File > Settings…** or by pressing CTRL+ALT+S:
 
 ![image](https://github.com/user-attachments/assets/c4e8fe82-2c96-4594-9b8f-f99a09757e31)
 
@@ -120,10 +120,10 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 
 # Finishing Touches
 
-If you want to edit or write code please import the IHMC Formatter. In order to send and receive ROS2 messages, you need to setup your network parameters. Downloading sources will allow you to view code inside **.jar** files. The additional steps are listed below:
+If you want to edit or write code please import the IHMC Formatter. In order to send and receive ROS2 messages, you need to set up your network parameters. Downloading sources will allow you to view code inside **.jar** files. The additional steps are listed below:
 
 <details>
-<summary>IHMC Formatting</summary>
+<summary>### IHMC Formatting</summary>
 
 In IntelliJ navigate to **Settings > Editor > Code Style**, and set the _Line separator:_ dropdown menu to _Unix and macOS (\n)_. Next, click the gear icon next to the _Scheme:_ option. Click the _Import Theme_ option, and then click _IntelliJ IDEA code style XML_. Navigate to `../repository-group/boardwalk-open-robotics/ihmc-java-toolkit/CodeFormatTemplates`, select _IHMCIntelliJFormatter_, and click **OK**. Press **OK** in the settings window to save everything.
 
@@ -131,6 +131,22 @@ In IntelliJ navigate to **Settings > Editor > Code Style**, and set the _Line se
 
 ![image](https://github.com/user-attachments/assets/a09eb032-ef1c-400e-a1b5-222d66037a3c)
 
-
 </details>
 
+<details>
+
+<summary>### ROS2 Networking Parameters</summary>
+
+We need to tell it to communicate with ROS2 correctly through specific parameters. Open the class `NetworkParametersCreater` in IntelliJ. To open a class press CTRL+N, type the class name, and press enter. To run the class press CTRL+SHIFT+F10 (there is also a little run button near the top right of IntelliJ). This will open a window (shown below). We have to change 2 values to set this up correctly, go to the next step:
+
+![image](https://github.com/user-attachments/assets/de2f1fae-0396-4d44-9e02-c57038490166)
+
+1. Where it says _RTPSDomainID_ we need to enter a number from 1 - 200. The _RTPSDomainID_ needs to be a whole number, and each machine on your network should have a different number. For example, at IHMC if there are 4 machines on the same network. Machine one sets the _RTPSDomainID_ to 12. Machine two sets it to 40. Machine three sets it to 128. The value doesn't matter, as long as each machine has a unique number:
+
+![image](https://github.com/user-attachments/assets/ecc71535-02a2-4073-9821-0534e06845ac)
+
+2. Where it says _RTPSSubnetID_, it is recommended that you put (0.0.0.0/24) to ensure the setup is correct initially. If you are familiar with ROS2 you can always change this later. The image below shows what you should have in that line:
+
+![image](https://github.com/user-attachments/assets/40c8a44d-33d5-463b-90e7-6be7e2b30a6e)
+
+</details>
