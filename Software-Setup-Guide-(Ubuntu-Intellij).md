@@ -10,7 +10,66 @@ If you happen to be using a laptop, it may require more RAM then the recommended
 
 # Git
 
-In order to download repositories your computer will need to have git installed. To check if you have Git installed open a terminal and try `git --version` and see if it tells you a version.
+In order to download repositories your computer will need to have Git installed. To check if you have Git installed open a terminal and try `git --version` and see if it tells you a version.
 
 1. **Install Git** with `sudo apt install git`. Verify the installation with `git --version`.
 2. **Install Git LFS**. Some of the repositories have large files and require Git LFS (Large File Storage) in order for the large files to be version controlled. To set that up correctly run through the steps at [Install Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage?platform=linux).
+
+
+***
+
+# Java
+
+Our software requires Java JDK 17. Open the terminal app and try `java --version`. If it is not installed you should see `Command 'java' not found, but can be installed with:` with a few options listed. To download Java 17, do the following:
+
+1. Run `sudo apt update` from the command line.
+2. Run `sudo apt install openjdk-17-jdk`.
+3. Type `java --version` to see the results.
+
+Check that the printed version is 17 something and you are all set.
+
+
+***
+
+# Gradle
+
+Open the terminal app so we can install Gradle. We will use Curl to allow for data transfer when downloading Gradle. The Gradle install will be done via the terminal. The following commands download Gradle using Curl, unzip the download, move it into the /opt folder, and symlink the Gradle folder so all Gradle locations are treated as one:
+
+1. Run `sudo apt install curl` from the command line
+2. Run `cd ~/Downloads`
+3. Run `curl -sL https://services.gradle.org/distributions/gradle-8.1.1-all.zip -o gradle.zip\`
+4. Run `unzip -q gradle.zip -d gradle`
+5. Run `sudo mv gradle/gradle-8.1.1/ /opt/`
+6. Run `sudo ln -s /opt/gradle-8.1.1/ /opt/gradle`
+7. Run `sudo ln -s /opt/gradle/bin/gradle /usr/bin/gradle`
+
+To verify the install was successful run `gradle -v` from the command line. It should tell you that you are using Gradle 8.1.1
+
+In order for Gradle to work properly with our software setup, we have to setup a `gradle.properties` file:
+
+8. Run `echo "org.gradle.jvmargs=-Xms4g -Xmx4g -Dfile.encoding=UTF-8" > ~/.gradle/gradle.properties`
+
+This will create the `gradle.properties` file in the right place and add the text to allocate 4 GB of memory to the JVM. This is the recommended amount to allocate to prevent running out of memory.
+
+
+***
+
+# Repositories
+
+Now that we have Git, Java, and Gradle installed, we can clone the required repositories.
+
+**Please Note**: Github requires that you set up [SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) or create a [Personal Access Token (PAT)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) in order to push code to and pull code from private repositories.
+
+We will create a workspace directory in which to clone `repository-group`. A separate workspace directory is not strictly necessary, but it provides a convenient place to sequester any work related to the project.
+
+1. Open a terminal window
+2. Run `mkdir ~/ws_alex`
+3. Run `cd ws_alex/`
+4. Run `git clone git@github.com:boardwalkrobotics/repository-group.git` or `git clone https://github.com/boardwalkrobotics/repository-group.git` depending on whether you are using SSH or a PAT.
+5. Run `cd repository-group/` to go into the repository you just cloned.
+
+That last step is important, as we will be cloning the remaining repos inside of `repository-group`, as its name suggests. For more details on why we do this and how it works, check the [readme](https://github.com/boardwalkrobotics/repository-group) for `repository-group`. The remaining repositories can be cloned by repeating step 4 from above and replacing the clone link with the appropriate repository link. 
+
+
+
+
