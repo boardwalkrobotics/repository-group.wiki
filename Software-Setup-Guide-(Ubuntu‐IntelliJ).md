@@ -88,35 +88,31 @@ You will need to update the submodule whenever you change your `alex-simulation`
 
 You can install IntelliJ IDEA Community from the Ubuntu Software app or by googling the download online. We use the free version which is IDEA Community. If IntelliJ isn’t opening, try reinstalling it.
 
-1. Navigate to **File > Open**, then click on the repository group folder inside the desired workspace. Click the **OK** button to open it. If it prompts you on how you want to open the project, choose **Gradle Project**. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do (shown below):
+1. Navigate to **File > Open**, then click on the repository group folder inside the desired workspace. Click the **OK** button to open it. If it prompts you on how you want to open the project, choose **Gradle Project**. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do:
 
 ![image](https://github.com/user-attachments/assets/7526cc93-e48a-4f71-9e16-3ddca500c4bb)
 
-2. We need to setup the **Project Structure** correctly. Go to **File > Project Structure** and make sure the SDK is set to **17**, and change the Language level: to **17** as well. Then press **OK** (shown below):
+2. We need to setup the **Project Structure** correctly. Go to **File > Project Structure** and make sure the SDK is set to **17**, and change the Language level: to **17** as well. Then press **OK**:
 
 ![image](https://github.com/user-attachments/assets/dceaf018-41f4-4649-b2d9-f89d64f51eae)
 
-3. Now we need to open the settings menu and setup Gradle and Java. The settings menu can be reached via **File > Settings…** or by pressing **Ctrl + Alt + S**:
+3. Now we need to open the settings menu and setup Gradle and Java. The settings menu can be reached via **File > Settings…** or by pressing **Ctrl+Alt+S**:
 
 ![image](https://github.com/user-attachments/assets/c4e8fe82-2c96-4594-9b8f-f99a09757e31)
 
-4. Once you have the settings Menu open, please navigate to the Build, Execution, Deployment > Build Tools > Gradle section. This is where we will setup Gradle to work with IHMC software (shown below):
+4. Once you have the settings Menu open, please navigate to the **Build, Execution, Deployment > Build Tools > Gradle** section. Change the dropdowns for (**Build and run using:**) and (**Run tests using:**) to be the _IntelliJ IDEA_ option. Where it says (**Distribution**) change the dropdown to Local installation. To the left of that navigate to where Gradle is installed locally. This should look like /opt/gradle-8.1.1 when you are finished. The (**Gradle JVM**) should be set to 17 java version “17.0.8”. Other versions of Java may work as well, This was tested on this specific version. Once you have these changes click the **OK** button:
 
-image-20240124-152340.png
+![image](https://github.com/user-attachments/assets/c8188f0c-d5fb-4da6-8a07-ee92dbe39f4f)
 
-5. In order for things to run correctly. Change the dropdowns for (Build and run using:) and (Run tests using:) to be the IntelliJ IDEA option. Where it says (Distribution) change the dropdown to Local installation. To the left of that navigate to where Gradle is installed locally. This should look like /opt/gradle-8.1.1 when you are finished. The (Gradle JVM) should be set to 17 java version “17.0.8”. Other versions of Java may work as well, This was tested on this specific version. Once you have these changes click the OK button (shown below):
+5. By default the Memory allocated by IntelliJ is not enough to run our software. We need to change the settings to allow for 4GB of storage. Do so by click **Help > Change Memory Settings** and set the value to 4096. Click save and restart and the change will be saved:
 
-image-20240124-154011.png
+![image](https://github.com/user-attachments/assets/9ebd2151-ce36-4ddc-bddf-b40e6a053aac)
 
-6. By default the Memory allocated by IntelliJ is not enough to run our software. We need to change the settings to allow for 4GB of storage. Do so by click Help > Change Memory Settings and set the value to 4096. Click save and restart and the change will be saved (shown below):
+6. Refresh Gradle by clicking the spinning arrows in the Gradle menu. It's near the top right of IntelliJ by default:
 
-image-20240123-230340.png
+![image](https://github.com/user-attachments/assets/8efbf184-f8e0-46fa-81b4-40eeb213866e)
 
-7. Once these settings are setup, refresh Gradle by clicking the spinning arrows in the Gradle menu, its near the top right of IntelliJ by default (shown below):
-
-image-20240123-231510.png
-
-8. The build will start and to ensure its successful by looking at the results of the build window (shown below):
+8. Wait for the project to build. You will see if it's successful by looking at the results of the build window:
 
 image-20240123-231539.png
 
