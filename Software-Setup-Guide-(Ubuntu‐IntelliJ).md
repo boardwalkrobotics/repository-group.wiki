@@ -88,7 +88,7 @@ You will need to update the submodule whenever you change your `alex-simulation`
 
 You can install IntelliJ IDEA Community from the Ubuntu Software app or by googling the download online. We use the free version which is IDEA Community. If IntelliJ isn’t opening, try reinstalling it.
 
-Navigate to File > Open, then click on the repository group folder inside the desired workspace. Click the OK button to open it. If it prompts you on how you want to open the project, choose Gradle Project. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do (shown below):
+1. Navigate to File > Open, then click on the repository group folder inside the desired workspace. Click the OK button to open it. If it prompts you on how you want to open the project, choose Gradle Project. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do (shown below):
 
 ![image](https://github.com/user-attachments/assets/7526cc93-e48a-4f71-9e16-3ddca500c4bb)
 
