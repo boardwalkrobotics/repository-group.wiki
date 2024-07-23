@@ -1,6 +1,6 @@
 # Overview
 
-This setup guide is based heavily on the [Guide to IHMC Software Setup (Ubuntu/IntelliJ)](https://ihmcrobotics.atlassian.net/wiki/spaces/Onboarding/pages/52035586/Guide+to+IHMC+Software+Setup+Ubuntu+IntelliJ) written by Nick Kitchel and others at IHMC.
+This setup guide is based heavily on the [Guide to IHMC Software Setup (Ubuntu/IntelliJ)](https://ihmcrobotics.atlassian.net/wiki/spaces/Onboarding/pages/52035586/Guide+to+IHMC+Software+Setup+Ubuntu+IntelliJ).
 
 It is recommended that your machine has at least 32 GB of RAM in order to get the best performance with our software. You can run with 16GB but you may have issues and occasionally run out of memory. We ask that you follow these instructions for setting up the software. This allows us to help if there are issues. If you setup the software in a different way it may be difficult to debug issues or errors. Listed below are the steps that can be followed to setup software for IHMC on a Ubuntu system using IntelliJ.
 
@@ -114,6 +114,17 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 
 8. Wait for the project to build. You will see if it's successful by looking at the results of the build window:
 
-image-20240123-231539.png
+![image](https://github.com/user-attachments/assets/7dd95bdd-0982-448d-bfc2-90ac9dd490d2)
 
-9. These are the steps to setup IntelliJ correctly, you are now all set to start running simulations and code.
+***
+
+# Finishing Touches
+
+If you want to edit or write code please import the IHMC Formatter. In order to send and receive ROS2 messages, you need to setup your network parameters. Downloading sources will allow you to view code inside **.jar** files. The additional steps are listed below:
+
+<details>
+<summary>IHMC Formatting</summary>
+<br>
+This is how you dropdown.
+</details>
+
