@@ -123,7 +123,7 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 If you want to edit or write code please import the IHMC Formatter. In order to send and receive ROS2 messages, you need to set up your network parameters. Downloading sources will allow you to view code inside **.jar** files. The additional steps are listed below:
 
 <details>
-<summary>### IHMC Formatting</summary>
+<summary>IHMC Formatting</summary>
 
 In IntelliJ navigate to **Settings > Editor > Code Style**, and set the _Line separator:_ dropdown menu to _Unix and macOS (\n)_. Next, click the gear icon next to the _Scheme:_ option. Click the _Import Theme_ option, and then click _IntelliJ IDEA code style XML_. Navigate to `../repository-group/boardwalk-open-robotics/ihmc-java-toolkit/CodeFormatTemplates`, select _IHMCIntelliJFormatter_, and click **OK**. Press **OK** in the settings window to save everything.
 
@@ -135,7 +135,7 @@ In IntelliJ navigate to **Settings > Editor > Code Style**, and set the _Line se
 
 <details>
 
-<summary>### ROS2 Networking Parameters</summary>
+<summary>ROS2 Networking Parameters</summary>
 
 We need to tell it to communicate with ROS2 correctly through specific parameters. Open the class `NetworkParametersCreater` in IntelliJ. To open a class press CTRL+N, type the class name, and press enter. To run the class press CTRL+SHIFT+F10 (there is also a little run button near the top right of IntelliJ). This will open a window (shown below). We have to change 2 values to set this up correctly, go to the next step:
 
@@ -150,3 +150,19 @@ We need to tell it to communicate with ROS2 correctly through specific parameter
 ![image](https://github.com/user-attachments/assets/40c8a44d-33d5-463b-90e7-6be7e2b30a6e)
 
 </details>
+
+<details>
+<summary>Download Sources</summary>
+
+Go to _Settings_ and scroll down to _Advanced Settings_ at the bottom. Click the checkbox that says _Download sources_ and press **OK** to save the changes:
+
+![image](https://github.com/user-attachments/assets/ff996e5b-7785-4223-93d6-56ced6d94f08)
+
+</details>
+
+
+***
+
+# Conclusion
+
+Once everything is set up, you can proceed to [insert alex entry point guide link here].
