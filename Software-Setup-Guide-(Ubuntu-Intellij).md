@@ -74,6 +74,11 @@ That last step is important, as we will be cloning the remaining repos inside of
 * [alex-simulation](https://github.com/boardwalkrobotics/alex-simulation)
 * [alex-operator-ui](https://github.com/boardwalkrobotics/alex-operator-ui)
 
-In addition, we need to include `alex-robot-models` inside of `alex-simulation` to ensure we have all the necessary robot URDFs and meshes.
+Finally, we need to initialize and update the `alex-robot-models` submodule inside of `alex-simulation` to ensure we have all the necessary robot URDFs and meshes. Navigate to `<path-depending-on-your-install-location>/repository-group/alex-simulation/src/main/resources` and run the following:
+
+1. Run `git submodule init`
+2. Run `git submodule update`
+
+You will need to update the submodule whenever you change your `alex-simulation` branch in order to see the contents of `alex-robot-models` on that branch. Check out [Git Tools - Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) for more information.
 
 
