@@ -10,7 +10,7 @@ If you happen to be using a laptop, it may require more RAM then the recommended
 
 # Git
 
-In order to download repositories your computer will need to have Git installed. To check if you have Git installed open a terminal and try `git --version` and see if it tells you a version.
+In order to download repositories, your computer will need to have Git installed. To check if you have Git installed open a terminal and try `git --version` and see if it tells you a version.
 
 1. **Install Git** with `sudo apt install git`. Verify the installation with `git --version`.
 2. **Install Git LFS**. Some of the repositories have large files and require Git LFS (Large File Storage) in order for the large files to be version controlled. To set that up correctly run through the steps at [Install Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage?platform=linux).
@@ -68,8 +68,12 @@ We will create a workspace directory in which to clone `repository-group`. A sep
 4. Run `git clone git@github.com:boardwalkrobotics/repository-group.git` or `git clone https://github.com/boardwalkrobotics/repository-group.git` depending on whether you are using SSH or a PAT.
 5. Run `cd repository-group/` to go into the repository you just cloned.
 
-That last step is important, as we will be cloning the remaining repos inside of `repository-group`, as its name suggests. For more details on why we do this and how it works, check the [readme](https://github.com/boardwalkrobotics/repository-group) for `repository-group`. The remaining repositories can be cloned by repeating step 4 from above and replacing the clone link with the appropriate repository link. 
+That last step is important, as we will be cloning the remaining repos inside of `repository-group`, as its name suggests. For more details on why we do this and how it works, check the [readme](https://github.com/boardwalkrobotics/repository-group) for `repository-group`. The remaining repositories can be cloned by repeating step 4 from above and replacing the clone link with the appropriate repository link. This link can be found by clicking the **<>Code** button on a given repository's home page. We need to clone the following repositories inside of `repository-group`:
 
+* [boardwalk-open-robotics](https://github.com/boardwalkrobotics/boardwalk-open-robotics)
+* [alex-simulation](https://github.com/boardwalkrobotics/alex-simulation)
+* [alex-operator-ui](https://github.com/boardwalkrobotics/alex-operator-ui)
 
+In addition, we need to include `alex-robot-models` inside of `alex-simulation` to ensure we have all the necessary robot URDFs and meshes.
 
 
