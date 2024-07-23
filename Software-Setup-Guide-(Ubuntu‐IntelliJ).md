@@ -88,16 +88,18 @@ You will need to update the submodule whenever you change your `alex-simulation`
 
 You can install IntelliJ IDEA Community from the Ubuntu Software app or by googling the download online. We use the free version which is IDEA Community. If IntelliJ isn’t opening, try reinstalling it.
 
-1. Navigate to File > Open, then click on the repository group folder inside the desired workspace. Click the OK button to open it. If it prompts you on how you want to open the project, choose Gradle Project. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do (shown below):
+1. Navigate to **File > Open**, then click on the repository group folder inside the desired workspace. Click the **OK** button to open it. If it prompts you on how you want to open the project, choose **Gradle Project**. If it prompts you to trust the directory press yes and navigate through whatever else it prompts you to do (shown below):
 
 ![image](https://github.com/user-attachments/assets/7526cc93-e48a-4f71-9e16-3ddca500c4bb)
 
-We need to setup the Project Structure correctly. Go to File > Project Structure and make sure the SDK is set to 17, and change the Language level: to 17 as well. Then press OK (shown below):
+We need to setup the **Project Structure** correctly. Go to **File > Project Structure** and make sure the SDK is set to **17**, and change the Language level: to **17** as well. Then press **OK** (shown below):
 
-image-20240123-230146.png
+![image](https://github.com/user-attachments/assets/dceaf018-41f4-4649-b2d9-f89d64f51eae)
+
 Now we need to open the settings menu and setup Gradle and Java correctly. Open the settings options menu in for IntelliJ by going to File > Settings… (shown below):
 
-image-20240123-224510.png
+![image](https://github.com/user-attachments/assets/c4e8fe82-2c96-4594-9b8f-f99a09757e31)
+
 Once you have the settings Menu open, please navigate to the Build, Execution, Deployment > Build Tools > Gradle section. This is where we will setup Gradle to work with IHMC software (shown below):
 
 image-20240124-152340.png
