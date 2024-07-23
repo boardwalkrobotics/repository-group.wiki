@@ -112,7 +112,7 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 
 ![image](https://github.com/user-attachments/assets/8efbf184-f8e0-46fa-81b4-40eeb213866e)
 
-8. Wait for the project to build. You will see if it's successful by looking at the results of the build window:
+7. Wait for the project to build. You will see if it's successful by looking at the results of the build window:
 
 ![image](https://github.com/user-attachments/assets/7dd95bdd-0982-448d-bfc2-90ac9dd490d2)
 
@@ -124,7 +124,7 @@ If you want to edit or write code please import the IHMC Formatter. In order to 
 
 <details>
 <summary>IHMC Formatting</summary>
-<br>
+
 This is how you dropdown.
 </details>
 
