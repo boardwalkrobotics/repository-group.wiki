@@ -92,27 +92,32 @@ You can install IntelliJ IDEA Community from the Ubuntu Software app or by googl
 
 ![image](https://github.com/user-attachments/assets/7526cc93-e48a-4f71-9e16-3ddca500c4bb)
 
-We need to setup the **Project Structure** correctly. Go to **File > Project Structure** and make sure the SDK is set to **17**, and change the Language level: to **17** as well. Then press **OK** (shown below):
+2. We need to setup the **Project Structure** correctly. Go to **File > Project Structure** and make sure the SDK is set to **17**, and change the Language level: to **17** as well. Then press **OK** (shown below):
 
 ![image](https://github.com/user-attachments/assets/dceaf018-41f4-4649-b2d9-f89d64f51eae)
 
-Now we need to open the settings menu and setup Gradle and Java correctly. Open the settings options menu in for IntelliJ by going to File > Settings… (shown below):
+3. Now we need to open the settings menu and setup Gradle and Java. The settings menu can be reached via **File > Settings…** or by pressing **Ctrl + Alt + S**:
 
 ![image](https://github.com/user-attachments/assets/c4e8fe82-2c96-4594-9b8f-f99a09757e31)
 
-Once you have the settings Menu open, please navigate to the Build, Execution, Deployment > Build Tools > Gradle section. This is where we will setup Gradle to work with IHMC software (shown below):
+4. Once you have the settings Menu open, please navigate to the Build, Execution, Deployment > Build Tools > Gradle section. This is where we will setup Gradle to work with IHMC software (shown below):
 
 image-20240124-152340.png
-In order for things to run correctly. Change the dropdowns for (Build and run using:) and (Run tests using:) to be the IntelliJ IDEA option. Where it says (Distribution) change the dropdown to Local installation. To the left of that navigate to where Gradle is installed locally. This should look like /opt/gradle-8.1.1 when you are finished. The (Gradle JVM) should be set to 17 java version “17.0.8”. Other versions of Java may work as well, This was tested on this specific version. Once you have these changes click the OK button (shown below):
+
+5. In order for things to run correctly. Change the dropdowns for (Build and run using:) and (Run tests using:) to be the IntelliJ IDEA option. Where it says (Distribution) change the dropdown to Local installation. To the left of that navigate to where Gradle is installed locally. This should look like /opt/gradle-8.1.1 when you are finished. The (Gradle JVM) should be set to 17 java version “17.0.8”. Other versions of Java may work as well, This was tested on this specific version. Once you have these changes click the OK button (shown below):
 
 image-20240124-154011.png
-By default the Memory allocated by IntelliJ is not enough to run our software. We need to change the settings to allow for 4GB of storage. Do so by click Help > Change Memory Settings and set the value to 4096. Click save and restart and the change will be saved (shown below):
+
+6. By default the Memory allocated by IntelliJ is not enough to run our software. We need to change the settings to allow for 4GB of storage. Do so by click Help > Change Memory Settings and set the value to 4096. Click save and restart and the change will be saved (shown below):
 
 image-20240123-230340.png
-Once these settings are setup, refresh Gradle by clicking the spinning arrows in the Gradle menu, its near the top right of IntelliJ by default (shown below):
+
+7. Once these settings are setup, refresh Gradle by clicking the spinning arrows in the Gradle menu, its near the top right of IntelliJ by default (shown below):
 
 image-20240123-231510.png
-The build will start and to ensure its successful by looking at the results of the build window (shown below):
+
+8. The build will start and to ensure its successful by looking at the results of the build window (shown below):
 
 image-20240123-231539.png
-These are the steps to setup IntelliJ correctly, you are now all set to start running simulations and code.
+
+9. These are the steps to setup IntelliJ correctly, you are now all set to start running simulations and code.
