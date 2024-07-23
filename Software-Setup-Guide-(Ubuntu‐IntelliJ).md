@@ -124,7 +124,7 @@ If you want to edit or write code please import the IHMC Formatter. In order to 
 
 <details>
 <summary>IHMC Formatting</summary>
-<br>
+
 In IntelliJ navigate to **Settings > Editor > Code Style**, and set the _Line separator:_ dropdown menu to _Unix and macOS (\n)_. Next, click the gear icon next to the _Scheme:_ option. Click the _Import Theme_ option, and then click _IntelliJ IDEA code style XML_. Navigate to `../repository-group/boardwalk-open-robotics/ihmc-java-toolkit/CodeFormatTemplates`, select _IHMCIntelliJFormatter_, and click **OK**. Press **OK** in the settings window to save everything.
 
 ![image](https://github.com/user-attachments/assets/6d21b916-dc4b-4d86-b44d-881b9b30e1b1)
