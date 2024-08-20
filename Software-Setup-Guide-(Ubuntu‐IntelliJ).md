@@ -165,4 +165,4 @@ Go to _Settings_ and scroll down to _Advanced Settings_ at the bottom. Click the
 
 # Conclusion
 
-Once everything is set up, you can proceed to the [Getting Started](https://github.com/boardwalkrobotics/alex-simulation/wiki/Getting-Started) guide in the Alex-Simulation repository wiki.
+Once everything is set up, you can proceed to the [Getting Started](https://github.com/boardwalkrobotics/alex-simulation/wiki/Getting-Started-with-Alex-Simulation) guide in the Alex-Simulation repository wiki.
